@@ -1,6 +1,6 @@
 import TaskCard from './TaskCard'
 
-export default function TaskList({ tasks, onToggle, onDelete }) {
+export default function TaskList({ tasks, members = [], onToggle, onEdit, onDelete }) {
     if (!tasks.length) {
         return (
             <div className="empty-state">
@@ -14,7 +14,7 @@ export default function TaskList({ tasks, onToggle, onDelete }) {
     return (
         <div className="task-list">
             {tasks.map((task) => (
-                <TaskCard key={task.id} task={task} onToggle={onToggle} onDelete={onDelete} />
+                <TaskCard key={task.id} task={task} members={members} onToggle={onToggle} onEdit={onEdit} onDelete={onDelete} />
             ))}
         </div>
     )

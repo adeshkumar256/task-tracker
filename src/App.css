@@ -52,6 +52,7 @@
     background: transparent;
     text-align: left;
     font-weight: 600;
+    text-decoration: none;
 }
 
 .nav-item:hover {
@@ -238,6 +239,7 @@
     background: #ff7a52;
     font-weight: 700;
     box-shadow: 0 8px 18px rgba(255, 122, 82, .16);
+    text-decoration: none;
 }
 
 .primary-button:hover {
@@ -590,6 +592,229 @@
     background: #fff;
 }
 
+.nav-item {
+    text-decoration: none;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.project-card {
+    border: 1px solid #edf0f5;
+    border-radius: 12px;
+    padding: 18px;
+    background: #fff;
+}
+
+.project-card h3 {
+    margin: 12px 0 5px;
+}
+
+.project-card p {
+    margin: 0 0 14px;
+    color: #969dab;
+    font-size: 12px;
+}
+
+.project-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.project-color {
+    width: 12px;
+    height: 12px;
+    border-radius: 4px;
+}
+
+.project-actions,
+.team-card-actions,
+.task-actions {
+    display: flex;
+    gap: 4px;
+}
+
+.project-actions button,
+.team-card-actions button {
+    width: 31px;
+    height: 31px;
+    display: grid;
+    place-items: center;
+    border: 0;
+    border-radius: 7px;
+    color: #929aaa;
+    background: #f7f8fb;
+}
+
+.project-actions button:hover,
+.team-card-actions button:hover {
+    color: #ff7951;
+    background: #fff0ec;
+}
+
+.project-members {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 14px 0;
+    color: #929aaa;
+}
+
+.project-members small {
+    margin-left: auto;
+}
+
+.avatar-stack {
+    display: flex;
+}
+
+.avatar-stack span {
+    width: 28px;
+    height: 28px;
+    display: grid;
+    place-items: center;
+    margin-left: -5px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    color: #62718f;
+    background: #e4ebf7;
+    font-size: 9px;
+    font-weight: 700;
+}
+
+.avatar-stack span:first-child {
+    margin-left: 0;
+}
+
+.project-progress {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 7px;
+    color: #969dab;
+    font-size: 11px;
+}
+
+.project-progress strong {
+    color: #626b7c;
+}
+
+.member-checklist {
+    display: grid;
+    gap: 5px;
+    max-height: 120px;
+    overflow: auto;
+}
+
+.check-row {
+    display: flex !important;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 8px !important;
+    margin: 0 !important;
+    padding: 5px;
+}
+
+.check-row input {
+    width: auto;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.team-card {
+    position: relative;
+    border: 1px solid #edf0f5;
+    border-radius: 12px;
+    padding: 24px 18px 18px;
+    background: #fff;
+}
+
+.team-card-actions {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+}
+
+.member-avatar {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    color: #62718f;
+    font-weight: 700;
+}
+
+.team-card h3 {
+    margin: 12px 0 3px;
+}
+
+.team-card p {
+    margin: 0 0 9px;
+    color: #969dab;
+    font-size: 12px;
+}
+
+.role-badge {
+    display: inline-flex;
+    border-radius: 5px;
+    padding: 4px 8px;
+    color: #6688b7;
+    background: #edf4ff;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.assigned-projects {
+    display: grid;
+    gap: 4px;
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 1px solid #f0f2f6;
+}
+
+.assigned-projects span {
+    color: #a0a6b3;
+    font-size: 10px;
+}
+
+.assigned-projects strong {
+    font-size: 11px;
+}
+
+.task-actions {
+    grid-column: 3;
+}
+
+.task-actions .more-button {
+    width: 28px;
+    height: 28px;
+}
+
+.assignee-chip {
+    display: inline-flex;
+    align-items: center;
+}
+
+.assignee-chip>span {
+    width: 22px;
+    height: 22px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    color: #62718f;
+    background: #e4ebf7;
+    font-size: 8px;
+    font-weight: 700;
+}
+
 @media (max-width: 800px) {
     .app-shell {
         grid-template-columns: 72px minmax(0, 1fr);
@@ -762,6 +987,10 @@
     }
 
     .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-grid {
         grid-template-columns: 1fr;
     }
 }
